@@ -1,0 +1,12 @@
+﻿.ipynb_checkpoints/
+__pycache__/
+*.pyc
+.env
+stream/output/
+stream/checkpoints/
+notebooks/stream/output/
+notebooks/stream/checkpoints/
+notebooks/stream/input/orders/*.json
+*.parquet
+*.crc
+_spark_metadata/
